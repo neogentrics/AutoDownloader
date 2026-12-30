@@ -23,6 +23,8 @@
   </ItemGroup>
 
   <ItemGroup>
+    <!-- The logger has no WPF dependencies. Test it without targeting Windows. -->
+    <Compile Include="..\AutoDownloader.UI\DeveloperLogger.cs" Link="DeveloperLogger.cs" />
     <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
   </ItemGroup>
 
